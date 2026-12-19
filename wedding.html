@@ -1,0 +1,707 @@
+<title>Bharat and Tanu wedding invitation</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Mobile wedding invitation book with a Radha-Krishna theme for Bharat Yadav and Tanu Yadav: Lagan on 10 March 2027 and Haldi on 11 March 2027. Pull the tassel on the peacock-blue cover to open it, then turn ten 3D pages: Radha and Krishna in the moonlight, names over blurred photos, the invitation, an Our Story carousel, the celebrations, Lagan, Haldi, a blessing, a wish form and a thank-you. A soft bansuri melody plays from a button.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&family=Tiro+Devanagari+Hindi&display=swap">
+<style>
+/* Layout: one full-screen stage holding a hardbound book. Peacock-blue silk cover with gold foil and a ring of mor pankh feathers; cream pages with gold borders and feather corners. Pages turn in 3D around the spine. Ground is deep night teal; accents are gold and marigold. */
+:root{
+  --ink:#04161d;
+  --night:#082b3a;
+  --deep:#0d3446;
+  --gold:#e0b863;
+  --gold-d:#9a7424;
+  --foil:#b8903f;
+  --ivory:#fbf3dc;
+  --paper-a:#fcf5df;
+  --paper-b:#f0e2b6;
+  --lotus:#c8567a;
+  --marigold:#e8a317;
+  --display:"Cormorant Garamond","Times New Roman",serif;
+  --caps:"Cinzel","Cormorant Garamond",serif;
+  --body:"Jost","Helvetica Neue",Arial,sans-serif;
+  --deva:"Tiro Devanagari Hindi","Noto Serif Devanagari",serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{background:radial-gradient(120% 90% at 50% 40%,#0a3446 0%,#04161d 72%);background-color:var(--ink);color:var(--ivory);height:100%;overflow:hidden}
+body{margin:0;font-family:var(--body);font-weight:300;font-size:16px;line-height:1.55;padding-block:0}
+h1,h2,h3,p{margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+.stage{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:12px max(16px,env(safe-area-inset-right,0px)) 12px max(16px,env(safe-area-inset-left,0px))}
+
+/* ---------- Book ---------- */
+.book{--h:min(74svh,620px);position:relative;height:var(--h);width:min(90vw,calc(var(--h)*.66));container-type:inline-size;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.book::before{content:"";position:absolute;left:4%;right:2%;bottom:-16px;height:22px;background:radial-gradient(50% 50% at 50% 50%,rgba(0,0,0,.6),transparent);filter:blur(5px);z-index:0}
+.book::after{content:"";position:absolute;top:4px;bottom:4px;right:-6px;width:7px;border-radius:0 3px 3px 0;background:repeating-linear-gradient(90deg,#f1e3b9 0 1px,#bfa56f 1px 2px);z-index:0}
+.leaf{position:absolute;inset:0;transform-origin:left center;transform-style:preserve-3d;will-change:transform}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;border-radius:2px 6px 6px 2px;box-shadow:0 0 calc(var(--sh,0) * 34px) rgba(0,0,0,calc(var(--sh,0) * .55))}
+.face.back{transform:rotateY(180deg);border-radius:6px 2px 2px 6px}
+.sh{position:absolute;inset:0;pointer-events:none;z-index:6;background:linear-gradient(90deg,rgba(5,25,30,0),rgba(5,25,30,.6))}
+.front>.sh{opacity:var(--fs,0)}
+.back>.sh{opacity:var(--bs,0)}
+
+/* ---------- Cover ---------- */
+.cover{background:var(--cover) center/100% 100% no-repeat,#0a4a5c}
+.cover::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.5),rgba(0,0,0,0) 7%),linear-gradient(100deg,rgba(255,255,255,.09),rgba(255,255,255,0) 40%,rgba(0,0,0,.2));pointer-events:none}
+.gtext{position:absolute;left:0;right:0;text-align:center;pointer-events:none}
+.gtext.top{top:6.5%;font-family:var(--deva);font-size:5.6cqw;color:#f6e3a6}
+.gtext.bot{bottom:6.8%;font-family:var(--caps);font-size:3cqw;letter-spacing:.34em;text-transform:uppercase;color:var(--gold)}
+.pull{position:absolute;left:50%;top:-1px;z-index:5;width:22cqw;margin-left:-11cqw;display:flex;flex-direction:column;align-items:center;touch-action:none;cursor:grab;-webkit-tap-highlight-color:transparent}
+.pull:active{cursor:grabbing}
+.cord{width:2px;height:calc(var(--h)*.27);background:linear-gradient(180deg,#9c7a32,#f6e3a6,#9c7a32)}
+.seal{width:19cqw;height:19cqw;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 28%,#fff0c4,#e0b863 55%,#92712c);box-shadow:0 6px 14px rgba(0,0,0,.45),inset 0 0 0 2px rgba(255,255,255,.25),inset 0 0 0 5px rgba(120,84,20,.25);font-family:var(--display);font-weight:600;font-size:6.4cqw;color:#0d3446}
+.cord2{width:2px;height:5cqw;background:#c9a24f}
+.tassel{transform-origin:50% 0;animation:sway 2.8s ease-in-out infinite;display:flex;flex-direction:column;align-items:center}
+.book.dragging .tassel,.book.open .tassel{animation:none}
+@keyframes sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+.bead{width:5.4cqw;height:5.4cqw;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff0c4,#c9a24f 60%,#8a6a25)}
+.fringe{width:7.6cqw;height:15cqw;margin-top:-.6cqw;clip-path:polygon(18% 0,82% 0,100% 100%,0 100%);background:repeating-linear-gradient(90deg,#e6c577 0 1.2px,#14808a 1.2px 2.6px)}
+
+/* ---------- Paper pages ---------- */
+.pg{background:var(--paper) 0 0/240px 240px,linear-gradient(160deg,var(--paper-a),var(--paper-b));color:var(--deep)}
+.pg::before{content:"";position:absolute;inset:0;background:var(--frame) center/100% 100% no-repeat;pointer-events:none;z-index:2}
+.pg::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:3;background:linear-gradient(90deg,rgba(40,30,10,.28),rgba(40,30,10,0) 9%)}
+.pg.back::after{background:linear-gradient(270deg,rgba(40,30,10,.28),rgba(40,30,10,0) 9%)}
+.pg.back .mark{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--deva);font-size:6cqw;color:rgba(154,116,36,.35)}
+.pgbody{position:absolute;inset:9cqw 8cqw 11cqw;overflow-y:auto;overflow-x:hidden;touch-action:pan-y;scrollbar-width:none;display:flex;flex-direction:column;z-index:1;user-select:text;-webkit-user-select:text}
+.pgbody::-webkit-scrollbar{display:none}
+.pc{margin-block:auto;width:100%;display:flex;flex-direction:column;align-items:center;gap:3cqw;text-align:center}
+.pc.full{height:100%;margin-block:0}
+.pn{position:absolute;left:0;right:0;bottom:4.4cqw;text-align:center;font-family:var(--caps);font-size:2.8cqw;letter-spacing:.3em;color:var(--gold-d);z-index:1}
+.cap{font-family:var(--caps);font-size:max(9.5px,2.7cqw);letter-spacing:.28em;text-transform:uppercase;color:var(--gold-d)}
+.pg h2{font-family:var(--display);font-weight:600;font-size:max(22px,8cqw);line-height:1.1;color:var(--deep);text-wrap:balance}
+.pg p{font-size:max(14px,3.9cqw);color:var(--deep)}
+.it{font-family:var(--display);font-style:italic;font-size:max(17px,5cqw);line-height:1.3;color:var(--deep)}
+.deva{font-family:var(--deva);letter-spacing:.05em;color:var(--gold-d);font-size:max(15px,4.4cqw)}
+.deva.big{font-size:max(26px,9cqw);color:var(--deep)}
+.orn{display:flex;align-items:center;justify-content:center;gap:3cqw;color:var(--gold-d);width:100%}
+.orn::before,.orn::after{content:"";height:1px;flex:0 1 16cqw;background:linear-gradient(90deg,transparent,var(--foil))}
+.orn::after{background:linear-gradient(270deg,transparent,var(--foil))}
+.art svg{display:block;max-width:100%;height:auto;margin-inline:auto}
+
+/* arches */
+.arch{position:relative;flex:1;width:100%;min-height:0;border:1px solid var(--foil);border-radius:999px 999px 0 0;padding:1.6cqw}
+.arch-in{position:relative;width:100%;height:100%;overflow:hidden;border-radius:999px 999px 0 0;border:1px solid rgba(184,144,63,.6);background:#06202f}
+.arch-in.scene{background:var(--scene) center bottom/cover no-repeat,#06202f}
+.bg{position:absolute;inset:0;overflow:hidden}
+.bg i{position:absolute;inset:-14%;background-size:cover;background-position:center;filter:blur(7px) saturate(1.1);opacity:0;transition:opacity 2s ease;animation:zoom 20s ease-in-out infinite alternate}
+.bg i.on{opacity:1}
+@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.18)}}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,32,47,.35) 0%,rgba(6,32,47,.55) 55%,rgba(6,32,47,.85) 100%)}
+.names{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1cqw;padding:0 4cqw;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.names .small{font-family:var(--caps);font-size:max(9px,2.6cqw);letter-spacing:.3em;text-transform:uppercase;color:#f6e3a6}
+.names .nm{font-family:var(--display);font-weight:500;font-size:2.2rem;font-size:max(30px,11.5cqw);line-height:1;color:var(--ivory)}
+.names .amp{font-family:var(--display);font-style:italic;font-size:max(22px,7.5cqw);line-height:1;color:var(--gold)}
+
+.person .role{font-family:var(--caps);font-size:max(9.5px,2.7cqw);letter-spacing:.3em;text-transform:uppercase;color:var(--gold-d)}
+.person .nm2{font-family:var(--display);font-weight:600;font-size:max(26px,9.5cqw);line-height:1.1;color:var(--deep)}
+.person .rel{font-size:max(13px,3.6cqw)!important;color:rgba(13,52,70,.85)}
+
+/* story */
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:3cqw;scrollbar-width:none;width:100%;position:relative}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 88%;scroll-snap-align:center;min-width:0;margin:0}
+.ph{aspect-ratio:4/4.6;border-radius:999px 999px 4px 4px;border:1px solid var(--foil);padding:5px;max-width:100%}
+.ph div{width:100%;height:100%;border-radius:999px 999px 2px 2px;background-size:cover;background-position:center}
+.slide figcaption{margin-top:2.4cqw;font-family:var(--display);font-style:italic;font-size:max(16px,4.8cqw);color:var(--deep)}
+.ctrl{display:flex;align-items:center;justify-content:center;gap:4cqw}
+.arrow{width:38px;height:38px;border-radius:50%;border:1px solid var(--foil);background:transparent;color:var(--gold-d);display:grid;place-items:center;font-size:1rem}
+.dots{display:flex;gap:7px}
+.dots b{width:6px;height:6px;border-radius:50%;background:rgba(154,116,36,.3);transition:.25s}
+.dots b.on{background:var(--gold-d);transform:scale(1.35)}
+.link{background:none;border:0;color:var(--gold-d);text-decoration:underline;text-underline-offset:4px;font-size:.85rem;padding:4px}
+.fine{font-size:.75rem!important;color:rgba(13,52,70,.65)!important;max-width:30ch}
+
+/* events */
+.ev{display:flex;gap:3.5cqw;align-items:center;width:100%;padding:3cqw;border:1px solid var(--foil);border-radius:8px;text-align:left;background:rgba(255,255,255,.28)}
+.ev svg{flex:none;width:12cqw;height:12cqw}
+.evn{font-family:var(--display);font-weight:600;font-size:max(22px,7cqw)!important;line-height:1.1}
+.evn .deva{font-size:max(15px,4.4cqw);margin-left:2cqw}
+.evd{font-size:max(13px,3.7cqw)!important;color:rgba(13,52,70,.85)}
+.bigdate{display:flex;align-items:baseline;gap:3cqw;font-family:var(--display);color:var(--deep)}
+.bigdate .d{font-size:max(64px,24cqw);line-height:.95;color:var(--gold-d);font-weight:500}
+.bigdate .m{font-size:max(20px,6.4cqw);text-align:left;line-height:1.15}
+.count{display:flex;gap:2cqw;width:100%}
+.count div{flex:1;min-width:0;padding:2.4cqw 0;border:1px solid var(--foil);border-radius:6px;text-align:center}
+.count b{display:block;font-family:var(--display);font-size:max(22px,7cqw);font-weight:600;line-height:1;color:var(--deep);font-variant-numeric:tabular-nums}
+.count span{font-family:var(--caps);font-size:max(8px,2.1cqw);letter-spacing:.16em;text-transform:uppercase;color:var(--gold-d)}
+.venue{padding:3cqw;border:1px dashed var(--foil);border-radius:6px;font-size:max(13px,3.6cqw)!important}
+
+/* form */
+form{display:flex;flex-direction:column;gap:2.8cqw;width:100%;text-align:left}
+label,.lb{font-family:var(--caps);font-size:max(9px,2.5cqw);letter-spacing:.22em;text-transform:uppercase;color:var(--gold-d)}
+input[type=text],textarea{width:100%;margin-top:4px;background:rgba(255,255,255,.55);border:1px solid var(--foil);border-radius:6px;padding:10px 12px;color:var(--deep);font:inherit;font-size:16px}
+textarea{min-height:76px;resize:none}
+.choice{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:4px}
+.choice button{padding:10px 6px;border:1px solid var(--foil);background:transparent;border-radius:6px;font-size:.85rem;color:var(--deep)}
+.choice button[aria-pressed=true]{background:var(--deep);color:var(--ivory);border-color:var(--deep)}
+.btn{background:transparent;border:1px solid var(--deep);color:var(--deep);padding:11px 20px;border-radius:999px;font-family:var(--caps);letter-spacing:.16em;text-transform:uppercase;font-size:.7rem}
+.btn.solid{background:var(--deep);color:var(--ivory)}
+.thanks{width:100%;padding:5cqw 3cqw 3cqw;border:1px solid var(--foil);border-radius:999px 999px 8px 8px;margin-top:2cqw}
+.thanks .tt{font-family:var(--display);font-style:italic;font-size:max(17px,5cqw)}
+.thanks .row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:10px}
+.thanks a{display:inline-block;text-decoration:none}
+
+/* ---------- Under the book ---------- */
+.under{min-height:48px;display:flex;align-items:center;justify-content:center}
+.hint{display:flex;align-items:center;gap:10px;font-family:var(--caps);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:#f6e3a6;text-align:center}
+.hint .arr{display:inline-block;animation:nudge 1.6s ease-in-out infinite}
+.hint.flash{animation:flash .9s ease}
+@keyframes nudge{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+@keyframes flash{0%,100%{color:#f6e3a6}40%{color:#fff;text-shadow:0 0 12px rgba(224,184,99,.9)}}
+.bnav{display:flex;align-items:center;gap:16px}
+.bnav .arrow{width:44px;height:44px;color:var(--gold);border-color:var(--gold)}
+.bnav .arrow:disabled{opacity:.3;cursor:default}
+.bnav[hidden],.hint[hidden]{display:none}
+.bnav .lab{min-width:76px;text-align:center;font-family:var(--caps);font-size:.72rem;letter-spacing:.22em;color:#f6e3a6}
+
+.music{position:fixed;right:calc(14px + env(safe-area-inset-right,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:200;width:48px;height:48px;border-radius:50%;border:1px solid var(--gold);background:rgba(4,22,29,.9);color:var(--gold);display:grid;place-items:center}
+.music svg{width:22px;height:22px}
+.music .off{display:none}
+.music[aria-pressed=false] .on{display:none}
+.music[aria-pressed=false] .off{display:block}
+.music.playing{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(224,184,99,.5)}50%{box-shadow:0 0 0 9px rgba(224,184,99,0)}}
+@media (prefers-reduced-motion:reduce){.bg i{animation:none;transition:none}.music.playing,.tassel,.hint .arr{animation:none}}
+</style>
+
+<button class="music" id="music" aria-pressed="false" aria-label="Play music" type="button">
+  <svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg>
+  <svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/><path d="M3 3l18 18"/></svg>
+</button>
+
+<main class="stage">
+  <div class="book" id="book">
+
+    <!-- Cover -->
+    <div class="leaf" data-leaf>
+      <div class="face front cover">
+        <p class="gtext top">॥ राधे कृष्णा ॥</p>
+        <p class="gtext bot">Wedding invitation</p>
+        <div class="pull" id="pull" role="button" tabindex="0" aria-label="Pull the tassel down to open the invitation">
+          <div class="cord"></div>
+          <div class="seal">B&amp;T</div>
+          <div class="cord2"></div>
+          <div class="tassel"><div class="bead"></div><div class="fringe"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 1: Radha and Krishna -->
+    <div class="leaf" data-leaf><div class="face front pg"><div class="pgbody"><div class="pc full">
+      <p class="deva">॥ श्री राधा कृष्णाभ्यां नमः ॥</p>
+      <div class="arch"><div class="arch-in scene" role="img" aria-label="Radha and Krishna in front of the moon, beside the Yamuna"></div></div>
+      <p class="deva big">राधे राधे</p>
+      <p class="cap">Where love becomes devotion</p>
+    </div></div></div></div>
+
+    <!-- 2: names -->
+    <div class="leaf" data-leaf><div class="face front pg"><div class="pgbody"><div class="pc full">
+      <p class="deva">॥ शुभ विवाह ॥</p>
+      <div class="arch"><div class="arch-in">
+        <div class="bg" id="bg"></div><div class="shade"></div>
+        <div class="names"><span class="small">Wedding of</span><h1 class="nm">Bharat</h1><span class="amp">&amp;</span><h1 class="nm">Tanu</h1></div>
+      </div></div>
+      <p class="cap">Lagan · 10 March 2027</p>
+    </div></div></div></div>
+
+    <!-- 3: invitation -->
+    <div class="leaf" data-leaf><div class="face front pg"><div class="pgbody"><div class="pc">
+      <p class="cap">The invitation</p>
+      <h2>With the blessings of Shri Radha-Krishna</h2>
+      <p class="it">Together with our families, we joyfully invite you to bless the wedding of</p>
+      <div class="person"><p class="role">Bride</p><p class="nm2">Bharat Yadav</p><p class="rel">Son of Aman Devi</p></div>
+      <div class="orn">&#10086;</div>
+      <div class="person"><p class="role">Groom</p><p class="nm2">Tanu Yadav</p><p class="rel">With blessings of the Yadav family</p></div>
+      <p class="it">Your presence will complete our celebration.</p>
+    </div></div></div></div>
+
+    <!-- 4: story -->
+    <div class="leaf" data-leaf><div class="face front pg"><div class="pgbody"><div class="pc">
+      <p class="cap">Our story</p>
+      <h2>Moments we keep close</h2>
+      <div class="track" id="track" tabindex="0" aria-label="Our story photos"></div>
+      <div class="ctrl">
+        <button class="arrow" id="cprev" type="button" aria-label="Previous photo">&#8592;</button>
+        <div class="dots" id="dots"></div>
+        <button class="arrow" id="cnext" type="button" aria-label="Next photo">&#8594;</button>
+      </div>
+      <button class="link" id="pick" type="button">Use your own photos</button>
+      <p class="fine">Pick pictures from your phone. They replace the samples here and on page 2.</p>
+      <input id="files" type="file" accept="image/*" multiple hidden>
+    </div></div></div></div>
+
+    <!-- 5: celebrations -->
+    <div class="leaf" data-leaf><div class="face front pg"><div class="pgbody"><div class="pc">
+      <p class="cap">The celebrations</p>
+      <h2>Two days of joy</h2>
+      <div class="ev"><span id="ico-lagan"></span><div><p class="evn">Lagan<span class="deva">लगन</span></p><p class="evd">Wednesday, 10 March 2027</p></div></div>
+      <div class="ev"><span id="ico-haldi"></span><div><p class="evn">Haldi<span class="deva">हल्दी</span></p><p class="evd">Thursday, 11 March 2027</p></div></div>
+      <p class="venue">Venue and timings are shared by the family. Please ask them for the details.</p>
+    </div></div></div></div>
+
+    <!-- 6: lagan -->
+    <div class="leaf" data-leaf><div class="face front pg"><div class="pgbody"><div class="pc">
+      <p class="deva">॥ लगन ॥</p>
+      <h2>The Lagan</h2>
+      <div class="art" id="art-kalash"></div>
+      <p class="cap">Wednesday</p>
+      <div class="bigdate"><span class="d">10</span><span class="m">March<br>2027</span></div>
+      <div class="count" id="count1"></div>
+      <p class="it" id="note1"></p>
+    </div></div></div></div>
+
+    <!-- 7: haldi -->
+    <div class="leaf" data-leaf><div class="face front pg"><div class="pgbody"><div class="pc">
+      <p class="deva">॥ हल्दी ॥</p>
+      <h2>The Haldi</h2>
+      <div class="art" id="art-garland"></div>
+      <p class="cap">Thursday</p>
+      <div class="bigdate"><span class="d">11</span><span class="m">March<br>2027</span></div>
+      <div class="count" id="count2"></div>
+      <p class="it" id="note2"></p>
+      <p class="it">A celebration of turmeric, music and joy.</p>
+    </div></div></div></div>
+
+    <!-- 8: aashirwad -->
+    <div class="leaf" data-leaf><div class="face front pg"><div class="pgbody"><div class="pc">
+      <p class="cap">Aashirwad</p>
+      <div class="art" id="art-feather"></div>
+      <p class="deva big" style="font-size:max(19px,6.2cqw);line-height:1.5">बंसी की धुन-सा मधुर और यमुना-सा निर्मल रहे आपका प्रेम।</p>
+      <div class="orn">&#10086;</div>
+      <p class="it">May your love be as sweet as the flute&rsquo;s song and as constant as the Yamuna.</p>
+    </div></div></div></div>
+
+    <!-- 9: wishes -->
+    <div class="leaf" data-leaf><div class="face front pg"><div class="pgbody" id="pb9"><div class="pc">
+      <p class="cap">Your blessings</p>
+      <h2>Leave a wish</h2>
+      <form id="form">
+        <div><label for="name">Your name</label><input id="name" type="text" autocomplete="name" placeholder="Name" required></div>
+        <div><span class="lb" id="lbl-att">Will you be there?</span>
+          <div class="choice" role="group" aria-labelledby="lbl-att">
+            <button type="button" data-v="yes" aria-pressed="true">Happily coming</button>
+            <button type="button" data-v="no" aria-pressed="false">With you in spirit</button>
+          </div></div>
+        <div><label for="wish">Your wish</label><textarea id="wish" placeholder="A few kind words"></textarea></div>
+        <button class="btn solid" type="submit">Prepare my wish</button>
+      </form>
+      <div class="thanks" id="thanks" hidden>
+        <p class="tt" id="thanksText"></p>
+        <div class="row">
+          <button class="btn" id="copy" type="button">Copy</button>
+          <a class="btn" id="wa" href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+        <p class="fine" id="copied" style="margin:8px auto 0">Nothing is sent from this page. Copy the message or share it yourself.</p>
+      </div>
+    </div></div></div></div>
+
+    <!-- 10: thanks -->
+    <div class="leaf" data-leaf><div class="face front pg"><div class="pgbody"><div class="pc">
+      <p class="deva big">राधे राधे</p>
+      <div class="art" id="art-flute"></div>
+      <h2>With love and gratitude</h2>
+      <p class="it">We look forward to celebrating with you.</p>
+      <p class="cap">The Yadav family</p>
+      <p class="cap">Bharat &amp; Tanu · 10 &amp; 11 March 2027</p>
+      <button class="btn" id="again" type="button">Close the invitation</button>
+    </div></div></div></div>
+  </div>
+
+  <div class="under">
+    <p class="hint" id="hint1"><span class="arr">&#8595;</span> Pull the tassel down to open</p>
+    <div class="bnav" id="bnav" hidden>
+      <button class="arrow" id="prev" type="button" aria-label="Previous page">&#8592;</button>
+      <span class="lab" id="lab">1 / 10</span>
+      <button class="arrow" id="next" type="button" aria-label="Next page">&#8594;</button>
+    </div>
+  </div>
+</main>
+
+<script>
+(function(){
+  var REDUCED=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var book=document.getElementById('book');
+  var n1=function(x){return +x.toFixed(1);};
+  function uri(s){return 'url("data:image/svg+xml;utf8,'+encodeURIComponent(s)+'")';}
+  function wrap(w,h,inner,extra){return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 '+w+' '+h+'" '+(extra||'')+'>'+inner+'</svg>';}
+
+  /* ---------- Mor pankh (peacock feather) ---------- */
+  var FDEF='<linearGradient id="fv" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#0c5560"/><stop offset=".6" stop-color="#1b8f84"/><stop offset="1" stop-color="#46c3a0"/></linearGradient>';
+  function feather(x,y,L,w,rot){
+    var o='<g transform="translate('+x+' '+y+') rotate('+rot+')">';
+    o+='<path d="M0 '+n1(-L*.12)+'C'+n1(w*1.5)+' '+n1(-L*.3)+' '+n1(w*1.3)+' '+n1(-L*.8)+' 0 '+(-L)+'C'+n1(-w*1.3)+' '+n1(-L*.8)+' '+n1(-w*1.5)+' '+n1(-L*.3)+' 0 '+n1(-L*.12)+'Z" fill="url(#fv)" stroke="#e0b863" stroke-width=".6"/>';
+    for(var j=1;j<=8;j++){var yy=-L*(.2+.075*j),sp=w*1.15*(1-j/11);o+='<path d="M0 '+n1(yy)+'L'+n1(sp)+' '+n1(yy-L*.06)+'M0 '+n1(yy)+'L'+n1(-sp)+' '+n1(yy-L*.06)+'" stroke="#e6c577" stroke-width=".4" opacity=".55" fill="none"/>';}
+    o+='<path d="M0 0V'+(-L)+'" stroke="#e6c577" stroke-width="1.1"/>';
+    var ey=-L*.72,rx=w*.62,ry=w*.92;
+    o+='<ellipse cy="'+n1(ey)+'" rx="'+n1(rx)+'" ry="'+n1(ry)+'" fill="#e0b863"/><ellipse cy="'+n1(ey)+'" rx="'+n1(rx*.82)+'" ry="'+n1(ry*.82)+'" fill="#1d4f9e"/><ellipse cy="'+n1(ey)+'" rx="'+n1(rx*.58)+'" ry="'+n1(ry*.58)+'" fill="#1aa3a5"/><ellipse cy="'+n1(ey)+'" rx="'+n1(rx*.3)+'" ry="'+n1(ry*.3)+'" fill="#082a44"/>';
+    return o+'</g>';
+  }
+  function lotus(x,y,s,col){
+    var o='<g transform="translate('+x+' '+y+') scale('+s+')">';
+    [-56,-28,0,28,56].forEach(function(a){o+='<ellipse cy="-14" rx="5.5" ry="14" fill="'+col+'" stroke="#e0b863" stroke-width=".6" transform="rotate('+a+')"/>';});
+    return o+'</g>';
+  }
+  function marigold(x,y,r,n){
+    var o='';for(var i=0;i<n;i++){o+='<ellipse cx="'+x+'" cy="'+n1(y-r)+'" rx="'+n1(r*.5)+'" ry="'+r+'" fill="'+(i%2?'#f2a516':'#ffc83a')+'" transform="rotate('+n1(i*360/n)+' '+x+' '+y+')" opacity=".95"/>';}
+    return o+'<circle cx="'+x+'" cy="'+y+'" r="'+n1(r*.38)+'" fill="#8a3a0c"/>';
+  }
+
+  /* ---------- Cover, paper and page frame ---------- */
+  (function(){
+    var g='#e0b863',cx=180,cy=300,o='',i;
+    o+='<defs><linearGradient id="s" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11738a"/><stop offset="1" stop-color="#062f3e"/></linearGradient>'+FDEF+
+       '<pattern id="d" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M7 1l6 6-6 6-6-6z" fill="none" stroke="'+g+'" stroke-opacity=".13"/></pattern></defs>'+
+       '<rect width="360" height="560" fill="url(#s)"/><rect width="360" height="560" fill="url(#d)"/>'+
+       '<rect x="12" y="12" width="336" height="536" fill="none" stroke="'+g+'" stroke-width="1.6"/><rect x="20" y="20" width="320" height="520" fill="none" stroke="'+g+'" stroke-opacity=".6" stroke-width=".8"/>';
+    [[0,0,1,1],[360,0,-1,1],[0,560,1,-1],[360,560,-1,-1]].forEach(function(c){
+      o+='<g transform="translate('+c[0]+' '+c[1]+') scale('+c[2]+' '+c[3]+')"><path d="M20 70A50 50 0 0 0 70 20" fill="none" stroke="'+g+'" stroke-width="1.2"/><path d="M20 52A32 32 0 0 0 52 20" fill="none" stroke="'+g+'" stroke-opacity=".7" stroke-width=".8"/><circle cx="34" cy="34" r="3" fill="'+g+'"/></g>';
+    });
+    o+='<circle cx="'+cx+'" cy="'+cy+'" r="146" fill="none" stroke="'+g+'" stroke-width=".9"/><circle cx="'+cx+'" cy="'+cy+'" r="138" fill="none" stroke="'+g+'" stroke-opacity=".55" stroke-dasharray="2 5"/><circle cx="'+cx+'" cy="'+cy+'" r="52" fill="none" stroke="'+g+'" stroke-opacity=".6" stroke-width=".8"/>';
+    for(i=0;i<8;i++){o+='<ellipse cx="'+cx+'" cy="'+(cy-84)+'" rx="8" ry="22" fill="'+g+'" fill-opacity=".14" stroke="'+g+'" stroke-width=".7" transform="rotate('+(i*45+22.5)+' '+cx+' '+cy+')"/>';}
+    for(i=0;i<8;i++){o+='<g transform="rotate('+(i*45)+' '+cx+' '+cy+')">'+feather(cx,cy-50,84,17,0)+'</g>';}
+    o+='<path d="M186 84A18 18 0 1 0 186 120A14 14 0 1 1 186 84Z" fill="'+g+'" transform="translate(-6 -8)"/>';
+    o+='<path d="M60 482H300" stroke="'+g+'" stroke-opacity=".7" stroke-width=".8"/>';
+    [90,135,180,225,270].forEach(function(x){o+='<path d="M'+x+' 477l5 5-5 5-5-5z" fill="'+g+'"/>';});
+    book.style.setProperty('--cover',uri(wrap(360,560,o,'preserveAspectRatio="none"')));
+
+    var f='#b8903f',fr='<defs>'+FDEF+'</defs><rect x="10" y="10" width="340" height="540" fill="none" stroke="'+f+'" stroke-width="1.4"/><rect x="17" y="17" width="326" height="526" fill="none" stroke="'+f+'" stroke-opacity=".6" stroke-width=".7"/>';
+    fr+=feather(36,36,40,6.5,135)+feather(324,36,40,6.5,-135)+feather(36,524,40,6.5,45)+feather(324,524,40,6.5,-45);
+    fr+='<path d="M180 5l5 5-5 5-5-5z" fill="'+f+'"/><path d="M180 535l5 5-5 5-5-5z" fill="'+f+'"/>';
+    book.style.setProperty('--frame',uri(wrap(360,560,fr,'preserveAspectRatio="none"')));
+
+    var p="<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .45  0 0 0 0 .36  0 0 0 0 .15  0 0 0 .1 0'/></filter><rect width='100%' height='100%' filter='url(#n)'/></svg>";
+    book.style.setProperty('--paper',uri(p));
+  })();
+
+  /* ---------- Radha and Krishna in the moonlight ---------- */
+  (function(){
+    var N='#071a2e',g='#e0b863',S='';
+    S+='<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#06202f"/><stop offset=".6" stop-color="#0c4a63"/><stop offset="1" stop-color="#0f6a7d"/></linearGradient>'+
+       '<radialGradient id="moon" cx=".45" cy=".4" r=".7"><stop offset="0" stop-color="#fffbe9"/><stop offset="1" stop-color="#f1d98f"/></radialGradient>'+
+       '<linearGradient id="wat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b4a5c"/><stop offset="1" stop-color="#04202b"/></linearGradient>'+FDEF+'</defs>';
+    S+='<rect width="300" height="400" fill="url(#sky)"/>';
+    [[30,40],[70,22],[240,34],[270,80],[22,120],[282,150],[110,16],[200,14],[50,170],[255,200]].forEach(function(s){S+='<circle cx="'+s[0]+'" cy="'+s[1]+'" r="1.3" fill="#f6e3a6"/>';});
+    S+='<circle cx="150" cy="150" r="132" fill="#f1d98f" opacity=".07"/><circle cx="150" cy="150" r="112" fill="#f1d98f" opacity=".1"/><circle cx="150" cy="150" r="95" fill="url(#moon)"/>'+
+       '<circle cx="120" cy="120" r="9" fill="#e8cf84" opacity=".35"/><circle cx="182" cy="108" r="6" fill="#e8cf84" opacity=".3"/><circle cx="168" cy="190" r="11" fill="#e8cf84" opacity=".28"/>';
+    S+='<path d="M-5 96C40 80 70 70 110 40" stroke="#04161d" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M305 92C260 78 235 66 200 38" stroke="#04161d" stroke-width="7" fill="none" stroke-linecap="round"/>';
+    [[25,88],[55,76],[85,62],[105,46],[275,84],[250,72],[222,56],[203,42]].forEach(function(c){S+='<circle cx="'+c[0]+'" cy="'+c[1]+'" r="12" fill="#05222a"/>';});
+    [[40,103],[70,94],[262,98],[236,86]].forEach(function(c){S+='<circle cx="'+c[0]+'" cy="'+c[1]+'" r="2.4" fill="'+g+'"/>';});
+    /* Krishna */
+    S+='<g fill="'+N+'"><circle cx="120" cy="160" r="11"/><rect x="117" y="168" width="6" height="9"/>'+
+       '<path d="M103 178Q120 171 137 178L135 234L105 234Z"/><path d="M105 232L135 232Q151 288 146 334L95 334Q89 288 105 232Z"/></g>'+
+       '<g stroke="'+N+'" stroke-width="7" stroke-linecap="round" fill="none"><path d="M106 186Q90 214 80 189"/><path d="M134 186Q127 214 99 177"/></g>'+
+       '<path d="M110 154Q120 147 130 154" stroke="'+g+'" stroke-width="2.2" fill="none"/>'+feather(128,148,28,4.8,22)+
+       '<path d="M116 166L64 197" stroke="#f0c04e" stroke-width="3.2" stroke-linecap="round"/>'+
+       [[103,174],[95,178.8],[87,183.5],[79,188]].map(function(c){return '<circle cx="'+c[0]+'" cy="'+c[1]+'" r="1" fill="'+N+'"/>';}).join('')+
+       '<path d="M110 182Q120 202 130 182" stroke="'+g+'" stroke-width="1.5" fill="none"/><path d="M105 234L135 234" stroke="'+g+'" stroke-width="1.8"/><path d="M96 326Q120 334 145 326" stroke="'+g+'" stroke-width="1.6" fill="none"/>';
+    /* Radha */
+    S+='<g transform="translate(10 0)"><g fill="'+N+'"><path d="M176 168Q178 146 188 144Q202 146 202 170Q208 196 204 220L170 220Q166 190 176 168Z"/><path d="M171 216L203 216L201 246L173 246Z"/><path d="M173 244L201 244Q226 292 230 334L146 334Q150 292 173 244Z"/></g>'+
+       '<g stroke="'+N+'" stroke-width="6" stroke-linecap="round" fill="none"><path d="M202 224Q216 240 222 224"/><path d="M172 224Q158 238 150 222"/></g>'+
+       '<path d="M176 168Q178 146 188 144Q202 146 202 170Q208 196 204 220" stroke="'+g+'" stroke-width="1.2" fill="none"/><path d="M173 246L201 246" stroke="'+g+'" stroke-width="1.8"/><path d="M148 326Q188 336 228 326" stroke="'+g+'" stroke-width="1.6" fill="none"/><path d="M180 224Q188 240 196 224" stroke="'+g+'" stroke-width="1.4" fill="none"/>'+
+       lotus(224,226,.7,'#e87a9c')+'</g>';
+    S+='<rect y="334" width="300" height="66" fill="url(#wat)"/>';
+    [350,366,382].forEach(function(y,k){S+='<path d="M0 '+y+'Q25 '+(y-5)+' 50 '+y+'T100 '+y+'T150 '+y+'T200 '+y+'T250 '+y+'T300 '+y+'" stroke="'+g+'" stroke-opacity="'+(.3-k*.06)+'" fill="none"/>';});
+    S+='<ellipse cx="150" cy="352" rx="62" ry="5" fill="#f1d98f" opacity=".25"/><ellipse cx="150" cy="368" rx="40" ry="3.5" fill="#f1d98f" opacity=".18"/>';
+    S+='<ellipse cx="48" cy="380" rx="32" ry="7" fill="#0b5a4a"/>'+lotus(48,376,1.1,'#e87a9c')+'<ellipse cx="258" cy="386" rx="26" ry="6" fill="#0b5a4a"/>'+lotus(258,383,.9,'#e87a9c');
+    book.style.setProperty('--scene',uri(wrap(300,400,S,'preserveAspectRatio="xMidYMid slice"')));
+  })();
+
+  /* ---------- Small illustrations ---------- */
+  function kalash(sz){return wrap(48,48,'<path d="M14 20h20c3 4 4 9 1 14-2 3-6 5-11 5s-9-2-11-5c-3-5-2-10 1-14z" fill="#e8a317" stroke="#9a7424"/><rect x="16" y="15" width="16" height="5" rx="2" fill="#c8567a"/><circle cx="24" cy="10" r="6" fill="#9a7424"/><path d="M16 10c2-5 5-6 8-6M32 10c-2-5-5-6-8-6" stroke="#2f8f6a" stroke-width="2" fill="none"/>',sz?'width="'+sz+'" height="'+sz+'"':'');}
+  function marigoldIcon(){return wrap(48,48,marigold(24,24,11,12)+marigold(11,36,6,9)+marigold(37,36,6,9));}
+  function garland(){
+    var o='<path d="M5 14Q150 70 295 14" stroke="#4f7a2a" stroke-width="2.2" fill="none"/>';
+    for(var i=0;i<9;i++){var t=i/8,x=10+t*280,y=14+2*56*t*(1-t)+2;o+=marigold(n1(x),n1(y+6),9,10);}
+    return wrap(300,70,o,'width="100%"');
+  }
+  function bigFeather(){return wrap(160,170,'<defs>'+FDEF+'</defs>'+feather(80,160,150,30,0)+feather(80,160,120,24,-24)+feather(80,160,120,24,24),'width="58%"');}
+  function fluteArt(){
+    var o='<defs><linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6dc8e"/><stop offset=".5" stop-color="#d9a73c"/><stop offset="1" stop-color="#9a7424"/></linearGradient>'+FDEF+'</defs>';
+    o+='<rect x="30" y="38" width="200" height="9" rx="4.5" fill="url(#fl)" stroke="#9a7424" stroke-width=".6"/>';
+    for(var i=0;i<6;i++)o+='<circle cx="'+(112+i*16)+'" cy="42.5" r="2" fill="#3a2a08"/>';
+    o+='<circle cx="62" cy="42.5" r="2.6" fill="#3a2a08"/>';
+    o+='<path d="M30 42Q18 60 24 74" stroke="#c8567a" stroke-width="1.6" fill="none"/><circle cx="24" cy="76" r="3" fill="#e0b863"/>';
+    o+=feather(232,44,46,8,70)+lotus(130,30,.7,'#c8567a');
+    return wrap(260,90,o,'width="86%"');
+  }
+  function mount(id,svg){var el=document.getElementById(id);if(el)el.innerHTML=svg;}
+  mount('ico-lagan',kalash());mount('ico-haldi',marigoldIcon());
+  mount('art-kalash',kalash(78));mount('art-garland',garland());mount('art-feather',bigFeather());mount('art-flute',fluteArt());
+
+  /* ---------- Sample photos (stand-ins until real ones are picked) ---------- */
+  function svg(inner){return uri(wrap(400,500,inner,'preserveAspectRatio="xMidYMid slice"'));}
+  var defs=function(a,b){return '<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="'+a+'"/><stop offset="1" stop-color="'+b+'"/></linearGradient>'+FDEF+'</defs><rect width="400" height="500" fill="url(#g)"/>';};
+  var scenes=[
+    svg(defs('#06202f','#0f6a7d')+'<circle cx="200" cy="230" r="110" fill="#f6e6a8" opacity=".92"/><path d="M0 380h400v120H0z" fill="#04202b"/><ellipse cx="200" cy="400" rx="90" ry="8" fill="#f1d98f" opacity=".3"/>'+lotus(90,420,2,'#e87a9c')+lotus(320,440,1.6,'#e87a9c')),
+    svg(defs('#0a2a52','#0c5568')+feather(200,470,330,60,0)+feather(200,470,260,48,-22)+feather(200,470,260,48,22)),
+    svg(defs('#0c4a63','#e9a23a')+'<circle cx="200" cy="300" r="70" fill="#ffe3a0" opacity=".9"/><path d="M0 380h400v120H0z" fill="#04202b"/>'+[0,1,2,3,4].map(function(i){return marigold(60+i*70,405+(i%2)*14,22,12);}).join('')),
+    svg(defs('#06202f','#0f5f73')+'<rect x="30" y="360" width="340" height="14" rx="7" fill="#e0b863"/>'+[0,1,2,3,4,5].map(function(i){return '<circle cx="'+(70+i*52)+'" cy="367" r="2.6" fill="#3a2a08"/>';}).join('')+lotus(200,330,2.6,'#e87a9c')),
+    svg(defs('#2b0c3a','#0f6a7d')+'<circle cx="165" cy="260" r="78" fill="none" stroke="#e0b863" stroke-width="12"/><circle cx="235" cy="260" r="78" fill="none" stroke="#f6e3a6" stroke-width="12"/><path d="M200 168l8 12-8 10-8-10z" fill="#fff6d8"/>'),
+    svg(defs('#0a3a4a','#1b8f84')+'<ellipse cx="200" cy="420" rx="170" ry="26" fill="#0b5a4a" opacity=".85"/>'+lotus(200,400,4.4,'#f08aa8')+'<circle cx="200" cy="150" r="60" fill="#f6e6a8" opacity=".85"/>')
+  ];
+  var caps=['Where our story begins','Laughter that felt like home','Two hearts, one path','A song only we know','Hand in hand, forever','Two families, one celebration'];
+  var imgs=scenes.slice();
+
+  var bg=document.getElementById('bg'),cur=0,timer;
+  function buildBg(){
+    bg.innerHTML='';
+    imgs.forEach(function(u,i){var el=document.createElement('i');el.style.backgroundImage=u;el.style.animationDelay=(-i*4)+'s';if(i===0)el.className='on';bg.appendChild(el);});
+    cur=0;clearInterval(timer);
+    timer=setInterval(function(){var els=bg.children;if(!els.length)return;els[cur].classList.remove('on');cur=(cur+1)%els.length;els[cur].classList.add('on');},6000);
+  }
+
+  /* ---------- Story carousel ---------- */
+  var track=document.getElementById('track'),dots=document.getElementById('dots');
+  function buildTrack(){
+    track.innerHTML='';dots.innerHTML='';
+    imgs.forEach(function(u,i){
+      var f=document.createElement('figure');f.className='slide';
+      f.innerHTML='<div class="ph"><div></div></div><figcaption></figcaption>';
+      f.querySelector('.ph div').style.backgroundImage=u;
+      f.querySelector('figcaption').textContent=caps[i%caps.length];
+      track.appendChild(f);
+      var d=document.createElement('b');if(i===0)d.className='on';dots.appendChild(d);
+    });
+    track.scrollLeft=0;
+  }
+  function goTo(i){var s=track.children;if(!s.length)return;i=Math.max(0,Math.min(s.length-1,i));var el=s[i];track.scrollTo({left:el.offsetLeft-(track.clientWidth-el.offsetWidth)/2,behavior:REDUCED?'auto':'smooth'});}
+  function active(){var s=track.children,mid=track.scrollLeft+track.clientWidth/2,best=0,bd=1e9;for(var i=0;i<s.length;i++){var d=Math.abs(s[i].offsetLeft+s[i].offsetWidth/2-mid);if(d<bd){bd=d;best=i;}}return best;}
+  track.addEventListener('scroll',function(){var a=active();[].forEach.call(dots.children,function(d,i){d.classList.toggle('on',i===a);});},{passive:true});
+  document.getElementById('cprev').onclick=function(){goTo(active()-1)};
+  document.getElementById('cnext').onclick=function(){goTo(active()+1)};
+  track.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();e.stopPropagation();goTo(active()+1);}if(e.key==='ArrowLeft'){e.preventDefault();e.stopPropagation();goTo(active()-1);}});
+
+  var files=document.getElementById('files');
+  document.getElementById('pick').onclick=function(){files.click()};
+  function shrink(file){
+    return new Promise(function(res){
+      var r=new FileReader();
+      r.onload=function(){var im=new Image();im.onload=function(){
+        var m=1100,k=Math.min(1,m/Math.max(im.width,im.height)),c=document.createElement('canvas');
+        c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);
+        res('url("'+c.toDataURL('image/jpeg',.82)+'")');
+      };im.onerror=function(){res(null)};im.src=r.result;};
+      r.onerror=function(){res(null)};r.readAsDataURL(file);
+    });
+  }
+  files.onchange=function(){
+    var list=[].slice.call(files.files).slice(0,12);if(!list.length)return;
+    Promise.all(list.map(shrink)).then(function(out){out=out.filter(Boolean);if(!out.length)return;imgs=out;buildBg();buildTrack();});
+  };
+
+  /* ---------- Music: a soft bansuri over a tanpura drone (raga Bhupali) ---------- */
+  var btn=document.getElementById('music'),ctx=null,master=null,seqTimer=null,playing=false,step=0;
+  var Sa=293.66;
+  var phrase=[[1.25,1.3],[1.5,.7],[1.667,.7],[2,1.5],[1.667,.7],[1.5,.7],[1.25,1.3],[1.125,.7],[1,1.8],[1.125,.7],[1.25,.7],[1.5,1.3],[1.25,.7],[1.125,.7],[1,2.2],[0,1.2]];
+  function flute(f,t,len,vol){
+    var o=ctx.createOscillator(),o2=ctx.createOscillator(),lfo=ctx.createOscillator(),lg=ctx.createGain(),g=ctx.createGain(),g2=ctx.createGain();
+    o.type='sine';o2.type='triangle';o.frequency.value=f;o2.frequency.value=f*2;
+    lfo.frequency.value=5.2;lg.gain.value=f*.007;lfo.connect(lg);lg.connect(o.frequency);lg.connect(o2.frequency);
+    g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol,t+.12);g.gain.setValueAtTime(vol*.85,t+len*.7);g.gain.exponentialRampToValueAtTime(.0008,t+len+.35);
+    g2.gain.value=.12;o2.connect(g2);g2.connect(g);o.connect(g);g.connect(master);
+    [o,o2,lfo].forEach(function(n){n.start(t);n.stop(t+len+.5);});
+  }
+  function pluck(f,t,len,vol){
+    var o=ctx.createOscillator(),g=ctx.createGain();o.type='triangle';o.frequency.value=f;
+    g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol,t+.03);g.gain.exponentialRampToValueAtTime(.0008,t+len);
+    o.connect(g);g.connect(master);o.start(t);o.stop(t+len+.1);
+  }
+  function tick(){
+    if(!playing)return;
+    var n=phrase[step%phrase.length];
+    if(n[0]>0)flute(Sa*n[0],ctx.currentTime+.02,n[1],.2);
+    if(step%2===0)pluck(Sa*.5,ctx.currentTime+.02,3.2,.12);
+    step++;seqTimer=setTimeout(tick,n[1]*1000);
+  }
+  function startMusic(){
+    try{
+      if(!ctx){var AC=window.AudioContext||window.webkitAudioContext;ctx=new AC();master=ctx.createGain();master.gain.value=0;master.connect(ctx.destination);
+        [Sa/2,Sa*.75,Sa/2*1.004].forEach(function(f,i){var o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.value=f;g.gain.value=i===1?.05:.08;o.connect(g);g.connect(master);o.start();});
+      }
+      if(ctx.state==='suspended')ctx.resume();
+      master.gain.cancelScheduledValues(ctx.currentTime);master.gain.linearRampToValueAtTime(.55,ctx.currentTime+1.5);
+      playing=true;btn.setAttribute('aria-pressed','true');btn.setAttribute('aria-label','Pause music');btn.classList.add('playing');
+      clearTimeout(seqTimer);tick();
+    }catch(e){playing=false;}
+  }
+  function stopMusic(){
+    playing=false;clearTimeout(seqTimer);
+    if(master){master.gain.cancelScheduledValues(ctx.currentTime);master.gain.linearRampToValueAtTime(0,ctx.currentTime+.6);}
+    btn.setAttribute('aria-pressed','false');btn.setAttribute('aria-label','Play music');btn.classList.remove('playing');
+  }
+  btn.onclick=function(){playing?stopMusic():startMusic()};
+
+  /* ---------- Book engine ---------- */
+  var leaves=[].slice.call(book.querySelectorAll('[data-leaf]')),N=leaves.length,c=0,busy=false;
+  leaves.forEach(function(l,i){
+    var front=l.querySelector('.front');
+    if(i>=1){var pn=document.createElement('p');pn.className='pn';pn.innerHTML='&mdash; '+i+' &mdash;';front.appendChild(pn);}
+    var sh=document.createElement('div');sh.className='sh';front.appendChild(sh);
+    var back=document.createElement('div');back.className='face back pg';
+    back.innerHTML='<div class="mark">'+(i===0?'॥ राधे राधे ॥':'❖')+'</div><div class="sh"></div>';
+    l.appendChild(back);
+  });
+  var pull=document.getElementById('pull'),hint1=document.getElementById('hint1'),bnav=document.getElementById('bnav');
+  var prev=document.getElementById('prev'),next=document.getElementById('next'),lab=document.getElementById('lab');
+
+  function ease(x){return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;}
+  function tween(from,to,dur,fn,done){
+    var t0=performance.now();dur=REDUCED?1:dur;
+    (function s(now){var k=Math.min(1,(now-t0)/dur);fn(from+(to-from)*ease(k));if(k<1)requestAnimationFrame(s);else if(done)done();})(t0);
+  }
+  function render(i,t){
+    var l=leaves[i];l._t=t;
+    l.style.transform='perspective(1800px) rotateY('+(-t*180).toFixed(2)+'deg)';
+    l.style.zIndex=t>.5?(10+i):(100-i);
+    l.style.setProperty('--sh',Math.sin(Math.PI*t).toFixed(3));
+    l.style.setProperty('--fs',(t<.5?t*1.6:0).toFixed(3));
+    l.style.setProperty('--bs',(t>.5?(1-t)*1.6:0).toFixed(3));
+  }
+  var maxD=150;
+  function measure(){maxD=book.offsetWidth*.5;}
+  function setCover(t){
+    render(0,t);
+    pull.style.transform='translateY('+(t*maxD*.55).toFixed(1)+'px)';
+    pull.style.opacity=Math.max(0,1-t*1.6);
+  }
+  function sync(){
+    leaves.forEach(function(l,i){l.inert=(i===0)?(c>=1):(i!==c);});
+    lab.textContent=(c>=1?c:1)+' / '+(N-1);
+    prev.disabled=!(c>1);next.disabled=!(c>=1&&c<N-1);
+    var open=c>=1;
+    bnav.hidden=!open;hint1.hidden=open;
+    book.classList.toggle('open',open);
+  }
+  var T_FLIP=850;
+  function openCover(from){
+    if(busy||c>=1)return;busy=true;startMusic();
+    tween(from||0,1,900,setCover,function(){c=1;busy=false;sync();});
+  }
+  function closeBook(){
+    if(busy||c<1)return;busy=true;
+    var total=c,remaining=total;
+    for(var i=total-1;i>=0;i--){(function(i){
+      setTimeout(function(){
+        tween(1,0,i===0?900:700,i===0?setCover:function(v){render(i,v);},function(){
+          if(--remaining===0){c=0;busy=false;setCover(0);sync();}
+        });
+      },(total-1-i)*130);
+    })(i);}
+  }
+  function turnNext(){if(busy||c<1||c>=N-1)return;busy=true;var i=c;tween(0,1,T_FLIP,function(v){render(i,v);},function(){c=i+1;busy=false;sync();});}
+  function turnPrev(){if(busy||c<=1)return;busy=true;var i=c-1;tween(1,0,T_FLIP,function(v){render(i,v);},function(){c=i;busy=false;sync();});}
+  next.onclick=turnNext;prev.onclick=turnPrev;
+  document.getElementById('again').onclick=closeBook;
+  document.addEventListener('keydown',function(e){
+    if(c<1)return;
+    var tag=(e.target&&e.target.tagName)||'';if(tag==='INPUT'||tag==='TEXTAREA')return;
+    if(e.key==='ArrowRight')turnNext();if(e.key==='ArrowLeft')turnPrev();
+  });
+
+  /* tassel: the only way to open the cover */
+  var pd=null;
+  function tug(){
+    hint1.classList.remove('flash');void hint1.offsetWidth;hint1.classList.add('flash');
+    try{pull.querySelector('.tassel').animate([{transform:'translateY(0)'},{transform:'translateY(16px)'},{transform:'translateY(0)'}],{duration:520,easing:'ease-out'});}catch(_){}
+  }
+  pull.addEventListener('pointerdown',function(e){
+    if(busy||c>=1)return;
+    pd={y:e.clientY,moved:false,t:0};
+    try{pull.setPointerCapture(e.pointerId);}catch(_){}
+    book.classList.add('dragging');measure();
+  });
+  pull.addEventListener('pointermove',function(e){
+    if(!pd)return;
+    var dy=Math.max(0,e.clientY-pd.y);if(dy>6)pd.moved=true;
+    pd.t=Math.min(1,dy/maxD);setCover(pd.t);
+  });
+  function releasePull(){
+    if(!pd)return;var d=pd;pd=null;book.classList.remove('dragging');
+    if(d.moved&&d.t>.3){openCover(d.t);}
+    else{busy=true;tween(d.t,0,350,setCover,function(){busy=false;});tug();}
+  }
+  pull.addEventListener('pointerup',releasePull);
+  pull.addEventListener('pointercancel',releasePull);
+  pull.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();openCover(0);}});
+
+  /* swipe a page */
+  var drag=null;
+  book.addEventListener('pointerdown',function(e){
+    if(busy||c<1)return;
+    if(e.target.closest&&e.target.closest('.track,button,input,textarea,a,label'))return;
+    drag={x:e.clientX,y:e.clientY,state:'idle',last:e.clientX,lastT:e.timeStamp,v:0,t:0};
+  });
+  book.addEventListener('pointermove',function(e){
+    if(!drag)return;
+    var dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+    if(drag.state==='idle'){
+      if(Math.abs(dx)>10&&Math.abs(dx)>Math.abs(dy)*1.2){
+        if(dx<0&&c<N-1){drag.state='f';drag.i=c;}
+        else if(dx>0&&c>1){drag.state='b';drag.i=c-1;}
+        else{drag=null;return;}
+        try{book.setPointerCapture(e.pointerId);}catch(_){}
+        drag.x=e.clientX;dx=0;
+      }else return;
+    }
+    var W=book.offsetWidth*.85;
+    var t=drag.state==='f'?Math.min(1,Math.max(0,-dx/W)):Math.min(1,Math.max(0,1-dx/W));
+    var dt=e.timeStamp-drag.lastT;if(dt>0)drag.v=(e.clientX-drag.last)/dt;
+    drag.last=e.clientX;drag.lastT=e.timeStamp;drag.t=t;
+    render(drag.i,t);
+  });
+  function endDrag(){
+    if(!drag)return;var d=drag;drag=null;
+    if(d.state==='idle')return;
+    var fwd=d.state==='f',t=d.t,fast=Math.abs(d.v)>.5;
+    var done=fwd?(t>.3||(fast&&d.v<0)):(t<.7||(fast&&d.v>0));
+    var to=fwd?(done?1:0):(done?0:1);
+    busy=true;
+    tween(t,to,Math.max(200,700*Math.abs(to-t)+150),function(v){render(d.i,v);},function(){if(done)c=fwd?c+1:c-1;busy=false;sync();});
+  }
+  book.addEventListener('pointerup',endDrag);
+  book.addEventListener('pointercancel',endDrag);
+  window.addEventListener('resize',measure);
+
+  /* ---------- Countdowns: Lagan 10 March 2027, Haldi 11 March 2027 (00:00 IST) ---------- */
+  function pad(n){return String(n).padStart(2,'0');}
+  function box(v,l){return '<div><b>'+v+'</b><span>'+l+'</span></div>';}
+  function countdown(id,noteId,iso,future,past){
+    var t=new Date(iso).getTime(),el=document.getElementById(id),note=document.getElementById(noteId);
+    function r(){
+      var diff=t-Date.now(),isPast=diff<0,a=Math.abs(diff);
+      var d=Math.floor(a/864e5),h=Math.floor(a%864e5/36e5),m=Math.floor(a%36e5/6e4),s=Math.floor(a%6e4/1e3);
+      el.innerHTML=box(d,'Days')+box(pad(h),'Hours')+box(pad(m),'Mins')+box(pad(s),'Secs');
+      note.textContent=isPast?past:future;
+    }
+    r();setInterval(r,1000);
+  }
+  countdown('count1','note1','2027-03-10T00:00:00+05:30','Until the Lagan','The Lagan day has come. Thank you for your blessings.');
+  countdown('count2','note2','2027-03-11T00:00:00+05:30','Until the Haldi','The Haldi day has come. Thank you for your blessings.');
+
+  /* ---------- Blessing form ---------- */
+  var att='yes',choiceBtns=document.querySelectorAll('.choice button');
+  choiceBtns.forEach(function(b){b.onclick=function(){att=b.dataset.v;choiceBtns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});};});
+  var form=document.getElementById('form'),thanks=document.getElementById('thanks'),tt=document.getElementById('thanksText'),msg='';
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var n=document.getElementById('name').value.trim(),w=document.getElementById('wish').value.trim();
+    msg='Radhe Radhe! Dear Bharat & Tanu, congratulations on your wedding (Lagan on 10 March 2027, Haldi on 11 March 2027). '+(att==='yes'?'We will be there to celebrate with you. ':'We will be with you in spirit. ')+(w?w+' ':'')+'With love, '+n;
+    tt.textContent='Thank you, '+n+'. Your wish is ready to share.';
+    document.getElementById('wa').href='https://wa.me/?text='+encodeURIComponent(msg);
+    thanks.hidden=false;
+    var pb=document.getElementById('pb9');pb.scrollTo({top:pb.scrollHeight,behavior:REDUCED?'auto':'smooth'});
+  });
+  document.getElementById('copy').onclick=function(){
+    var note=document.getElementById('copied');
+    function ok(){note.textContent='Message copied. Paste it into a chat to send.';}
+    function fallback(){var t=document.createElement('textarea');t.value=msg;document.body.appendChild(t);t.select();try{document.execCommand('copy');ok();}catch(_){note.textContent='Select and copy this message: '+msg;}t.remove();}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(msg).then(ok,fallback);}else fallback();
+  };
+
+  leaves.forEach(function(l,i){render(i,0);});
+  measure();setCover(0);sync();buildBg();buildTrack();
+})();
+</script>
